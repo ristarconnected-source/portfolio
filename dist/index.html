@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="«Провинция» — линейка жидкостей для вейпа от компании «География».">
+  <meta name="theme-color" content="#040404">
+  <title>Провинция — География</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="shell header__inner">
+      <a class="header__logo" href="#top" aria-label="География, на главную"><img src="assets/logo-symbol.svg" width="44" height="70" alt="География"></a>
+      <nav class="header__nav" aria-label="Основное меню">
+        <a href="#flavors">Жидкости</a>
+        <a href="#benefits">Преимущества</a>
+        <a href="#about">О компании</a>
+        <a href="#partners">Партнёры</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="header__phone" href="tel:+79682206002">+ 7 968 220 6002</a>
+      <button class="mobile-menu-toggle" type="button" aria-controls="mobile-menu" aria-haspopup="dialog">Меню</button>
+      <dialog class="mobile-menu" id="mobile-menu" aria-label="Меню">
+        <button class="mobile-menu-close" type="button" autofocus>Закрыть</button>
+        <div class="mobile-menu__content">
+          <nav aria-label="Мобильное меню">
+            <a href="#flavors">Жидкости</a>
+            <a href="#benefits">Преимущества</a>
+            <a href="#about">О компании</a>
+            <a href="#partners">Партнёры</a>
+            <a href="#contacts">Контакты</a>
+          </nav>
+          <address>
+            <a href="tel:+79682206002">+ 7 968 220 6002</a>
+            <a href="mailto:geografiakompania@yandex.ru">geografiakompania@yandex.ru</a>
+          </address>
+          <div class="mobile-menu__social" role="group" aria-label="Социальные сети">
+            <picture class="social-icon"><img src="assets/mobile-social-vk.png" width="47" height="47" alt="ВКонтакте"></picture>
+            <picture class="social-icon"><img src="assets/mobile-social-wa.png" width="47" height="47" alt="WhatsApp"></picture>
+            <picture class="social-icon"><img src="assets/mobile-social-tg.png" width="47" height="47" alt="Telegram"></picture>
+          </div>
+        </div>
+      </dialog>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 class="hero__title" id="hero-title">
+        <picture>
+          <source media="(max-width: 720px)" srcset="assets/wordmark-mobile.png" width="570" height="160">
+          <img src="assets/wordmark-desktop.png" width="1440" height="371" alt="Провинция" fetchpriority="high">
+        </picture>
+      </h1>
+      <p class="hero__line">
+        <span class="hero__line-start">Созданные специально</span>
+        <span class="hero__line-center">Жидкости для вейпа</span>
+        <span class="hero__line-end">Для тебя</span>
+      </p>
+      <picture class="hero__art">
+        <source media="(max-width: 720px)" srcset="assets/hero-mobile.png" width="500" height="475">
+        <img src="assets/hero-desktop.png" width="880" height="369" alt="Красный трамвай на солнечной городской улице" fetchpriority="high">
+      </picture>
+    </section>
+
+    <section class="flavors section" id="flavors" aria-labelledby="flavors-title">
+      <h2 class="section-title" id="flavors-title">
+        <picture>
+          <source media="(max-width: 720px)" srcset="assets/heading-flavors-mobile.png" width="530" height="92">
+          <img src="assets/heading-flavors.png" width="800" height="127" alt="12 ярких вкусов" loading="lazy">
+        </picture>
+      </h2>
+      <p class="flavors__intro">Новая линейка жидкостей для вэйпов «Провинция» — это не просто ароматы, а путешествие по городам России</p>
+      <div class="flavors__viewport">
+        <div class="flavors__track" id="flavor-cards" tabindex="0" aria-label="Карточки вкусов">
+          <article class="flavor">
+            <h3>Химки</h3>
+            <picture class="flavor__image">
+              <source media="(max-width: 720px)" srcset="assets/khimki-mobile.png" width="150" height="419">
+              <img src="assets/khimki.png" width="420" height="420" alt="" loading="lazy">
+            </picture>
+            <div class="flavor__description">
+              <p>Спрайт</p>
+              <p>Крепость: 20 мг и strong · 30 мл</p>
+            </div>
+          </article>
+          <article class="flavor">
+            <h3>Ухта</h3>
+            <picture class="flavor__image"><img src="assets/ukhta.png" width="420" height="420" alt="" loading="lazy"></picture>
+            <div class="flavor__description">
+              <p>Персиковый чай</p>
+              <p>Крепость: 20 мг и strong · 30 мл</p>
+            </div>
+          </article>
+          <article class="flavor">
+            <h3>Тагил</h3>
+            <picture class="flavor__image"><img src="assets/tagil.png" width="420" height="420" alt="" loading="lazy"></picture>
+            <div class="flavor__description">
+              <p>Тропические фрукты</p>
+              <p>Крепость: 20 мг и strong · 30 мл</p>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="flavors__controls">
+        <button type="button" class="icon-button" data-flavor-step="-1" aria-controls="flavor-cards" aria-label="Предыдущий вкус"></button>
+        <button type="button" class="icon-button" data-flavor-step="1" aria-controls="flavor-cards" aria-label="Следующий вкус"></button>
+      </div>
+    </section>
+
+    <section class="benefits section" id="benefits" aria-labelledby="benefits-title">
+      <h2 class="section-title" id="benefits-title">
+        <img class="wide-only" src="assets/heading-benefits.png" width="860" height="349" alt="Почему выбирают нас" loading="lazy">
+        <img class="small-only" src="assets/heading-benefits-mobile.png" width="420" height="97" alt="Почему мы?" loading="lazy">
+      </h2>
+      <div class="benefits__grid">
+        <article class="benefit benefit--one">
+          <picture class="benefit__mark">
+            <source media="(max-width: 720px)" srcset="assets/mobile-benefit-1.png" width="114" height="126">
+            <img src="assets/benefit-1.png" width="130" height="144" alt="" loading="lazy">
+          </picture>
+          <h3>Разработка уникальных рецептур</h3>
+          <p>Миксологи разрабатывают каждый микс месяцами или годами, а все рецептуры запатентованы.</p>
+        </article>
+        <article class="benefit benefit--two">
+          <picture class="benefit__mark">
+            <source media="(max-width: 720px)" srcset="assets/mobile-benefit-2.png" width="159" height="117">
+            <img src="assets/benefit-2.png" width="134" height="88" alt="" loading="lazy">
+          </picture>
+          <h3>Качественные компоненты, в том числе зарубежные</h3>
+          <p>Компоненты проходят высокую степень очистки и все необходимые проверки.</p>
+        </article>
+        <article class="benefit benefit--three">
+          <picture class="benefit__mark">
+            <source media="(max-width: 720px)" srcset="assets/mobile-benefit-3.png" width="101" height="110">
+            <img src="assets/benefit-3.png" width="91" height="100" alt="" loading="lazy">
+          </picture>
+          <h3>Длительный срок годности</h3>
+          <p>Можно закупать товар на несколько месяцев вперёд, чтобы он всегда был под рукой.</p>
+        </article>
+        <article class="benefit benefit--four">
+          <picture class="benefit__mark">
+            <source media="(max-width: 720px)" srcset="assets/mobile-benefit-4.png" width="109" height="135">
+            <img src="assets/benefit-4.png" width="91" height="122" alt="" loading="lazy">
+          </picture>
+          <h3>Контроль технологических процессов</h3>
+          <p>Производитель премиум-сегмента тщательно контролирует производство, дорожа репутацией в вейп-сфере.</p>
+        </article>
+        <article class="benefit benefit--five">
+          <picture class="benefit__mark">
+            <source media="(max-width: 720px)" srcset="assets/mobile-benefit-5.png" width="156" height="111">
+            <img src="assets/benefit-5.png" width="152" height="107" alt="" loading="lazy">
+          </picture>
+          <h3>Сертификация продукции</h3>
+          <p class="wide-only">Помогает избежать правовых вопросов.</p>
+          <p class="small-only">Помогает избежать правовых вопросов.</p>
+        </article>
+        <div class="benefits__spray">
+        <picture>
+          <source media="(max-width: 720px)" srcset="assets/mobile-spray-red.png" width="425" height="564">
+          <img src="assets/spray-red.png" width="450" height="579" alt="" loading="lazy">
+        </picture>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="about__copy">
+        <h2 class="section-title" id="about-title">
+          <img class="wide-only" src="assets/heading-about.png" width="1182" height="291" alt="География — ваш гид в мире жидкостей для вейпов" loading="lazy">
+          <span>ГЕОГРАФИЯ - ВАШ ГИД</span>
+          <span>В МИРЕ ЖИДКОСТЕЙ</span>
+          <span>ДЛЯ ВЕЙПОВ</span>
+        </h2>
+        <p>Компания «География» создана для России. Качественные жидкости для вэйпов по доступным ценам. Линейка «Провинция» создавалась с любовью к каждому городу.</p>
+        <a class="cta" href="#contacts">Связаться с нами</a>
+      </div>
+      <img class="about__spray small-only" src="assets/mobile-about-spray.png" width="410" height="349" alt="" loading="lazy">
+      <picture class="about__figure">
+        <source media="(max-width: 720px)" srcset="assets/mobile-about-figure.png" width="265" height="363">
+        <img src="assets/about-figure.png" width="490" height="670" alt="" loading="lazy">
+      </picture>
+    </section>
+
+    <section class="partners section" id="partners" aria-labelledby="partners-title">
+      <h2 class="section-title" id="partners-title">
+        <img class="wide-only" src="assets/heading-partners.png" width="1020" height="217" alt="Нам доверяют" loading="lazy">
+        <img class="small-only" src="assets/heading-partners-mobile.png" width="460" height="106" alt="Наши друзья" loading="lazy">
+      </h2>
+      <div class="partners__track" tabindex="0" aria-label="Логотипы партнёров">
+        <div class="partner partner--emirates">
+          <picture>
+            <source media="(max-width: 720px)" srcset="assets/mobile-partner-emirates.png" width="230" height="103">
+            <img src="assets/partner-emirates.png" width="300" height="127" alt="Эмираты" loading="lazy">
+          </picture>
+        </div>
+        <div class="partner partner--pgvg">
+          <picture>
+            <source media="(max-width: 720px)" srcset="assets/mobile-partner-pgvg.png" width="210" height="56">
+            <img src="assets/partner-pgvg.png" width="260" height="69" alt="PGVG" loading="lazy">
+          </picture>
+        </div>
+        <div class="partner partner--third"><img src="assets/partner-third.png" width="270" height="76" alt="Логотип партнёра" loading="lazy"></div>
+      </div>
+    </section>
+
+    <section class="subscribe section" aria-labelledby="subscribe-title">
+      <img class="subscribe__figure subscribe__figure--left" src="assets/banner-left.png" width="275" height="456" alt="" loading="lazy">
+      <img class="subscribe__spray" src="assets/banner-spray.png" width="550" height="485" alt="" loading="lazy">
+      <picture class="subscribe__figure subscribe__figure--right">
+        <source media="(max-width: 720px)" srcset="assets/mobile-banner-right.png" width="330" height="431">
+        <img src="assets/banner-right.png" width="390" height="471" alt="" loading="lazy">
+      </picture>
+      <div class="subscribe__copy">
+        <h2 id="subscribe-title">
+          <picture>
+            <source media="(max-width: 720px)" srcset="assets/heading-subscribe-mobile.png" width="370" height="168">
+            <img src="assets/heading-subscribe.png" width="600" height="51" alt="Подпишитесь на наш канал" loading="lazy">
+          </picture>
+        </h2>
+        <p>Хотите первыми узнавать о новых акциях, специальных предложениях и важных обновлениях? Тогда подписывайтесь на наш Telegram-канал!</p>
+        <span class="cta cta--telegram" aria-label="Telegram">
+          <span class="cta--telegram__label">Telegram</span>
+          <img class="small-only telegram-icon" src="assets/mobile-telegram-icon.png" width="46" height="40" alt="" loading="lazy">
+          <img class="wide-only telegram-arrow" src="assets/telegram-arrow.png" width="46" height="40" alt="" loading="lazy">
+        </span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacts">
+    <div class="shell footer__grid">
+      <a class="footer__top" href="#top" aria-label="Наверх"><img src="assets/top-button.png" width="100" height="100" alt="" loading="lazy"></a>
+      <nav class="footer__nav" aria-label="Меню в подвале">
+        <p>Меню</p>
+        <a href="#benefits">Преимущества</a>
+        <a href="#flavors">Жидкости</a>
+        <a href="#about">О компании</a>
+        <a href="#partners">Партнёры</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <address class="footer__contacts">
+        <p>Контакты</p>
+        <a href="mailto:geografiakompania@yandex.ru">geografiakompania@yandex.ru</a>
+        <a href="tel:+79682206002">+ 7 968 220 6002</a>
+      </address>
+      <div class="footer__social" aria-label="Социальные сети">
+        <picture class="social-icon">
+          <source media="(max-width: 720px)" srcset="assets/mobile-social-vk.png" width="94" height="94">
+          <img src="assets/social-vk.png" width="120" height="120" alt="ВКонтакте" loading="lazy">
+        </picture>
+        <picture class="social-icon">
+          <source media="(max-width: 720px)" srcset="assets/mobile-social-wa.png" width="94" height="94">
+          <img src="assets/social-wa.png" width="120" height="120" alt="WhatsApp" loading="lazy">
+        </picture>
+        <picture class="social-icon">
+          <source media="(max-width: 720px)" srcset="assets/mobile-social-tg.png" width="94" height="94">
+          <img src="assets/social-tg.png" width="120" height="120" alt="Telegram" loading="lazy">
+        </picture>
+      </div>
+      <p class="footer__policy">Политика конфиденциальности</p>
+      <a class="footer__credit" href="https://t.me/djristar">Разработка сайта</a>
+    </div>
+  </footer>
+</body>
+</html>
